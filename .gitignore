@@ -1,0 +1,6 @@
+/*
+!/.gitignore
+!/audit.py
+!/test_audit.py
+!/README*.md
+!/.github/
